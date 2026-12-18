@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#080b10"><title>FIRE FIGHTER — Dead Zone Rescue</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="vignette"></div>
+<header class="topbar"><div class="logo">FIRE <b>FIGHTER</b><small>DEAD ZONE RESCUE</small></div><div class="topright"><span id="missionTag">MISSION 01</span><button id="pauseBtn">Ⅱ</button></div></header>
+<section id="hud" class="hidden">
+ <div class="objective"><small>ACTIVE OBJECTIVE</small><strong id="objectiveText">Reach the burning district</strong><div class="progress"><i id="progressBar"></i></div></div>
+ <div class="meters"><div><small>WATER</small><b id="waterText">100%</b></div><div><small>RESCUED</small><b id="rescuedText">0 / 3</b></div><div><small>FIRES OUT</small><b id="firesText">0 / 4</b></div></div>
+ <div class="crosshair">+</div>
+ <div class="hint" id="hint">WASD / arrows to move · E to interact · hold SPACE to spray</div>
+</section>
+<div id="touchControls" class="hidden">
+ <div class="stick"><button data-move="forward">▲</button><div><button data-move="left">◀</button><button data-move="back">▼</button><button data-move="right">▶</button></div></div>
+ <div class="touchActions"><button id="touchInteract">HELP</button><button id="touchSpray" class="spray">HOLD<br>SPRAY</button></div>
+</div>
+<div id="screen" class="screen">
+ <div class="menu">
+  <div class="eyebrow">TACTICAL RESCUE EXPERIENCE · BROWSER EDITION</div>
+  <h1>FIRE<br><em>FIGHTER</em></h1>
+  <p class="lead">The city is cut off. Fires are spreading. Your rescue crew is the last line of hope.</p>
+  <div class="menuButtons"><button id="playBtn" class="primary">DEPLOY TEAM <span>→</span></button><button id="briefBtn" class="ghost">MISSION BRIEFING</button><button id="settingsBtn" class="ghost">SETTINGS</button></div>
+  <div class="foot">3D BROWSER GAME <i>•</i> MOBILE + DESKTOP <i>•</i> PROTOTYPE 0.2</div>
+ </div>
+</div>
+<div id="modal" class="screen hidden"><div class="dialog"><button class="close" id="closeModal">×</button><div id="modalContent"></div></div></div>
+<div id="toast"></div>
+<script type="module" src="game.js"></script>
+</body></html>
